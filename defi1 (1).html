@@ -1,0 +1,54 @@
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="defi1.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <button id="but">Cliquez sur moi</button>
+    <ul id="listeligne">
+    </ul>
+    <footer>
+        <img src="https://www.tisseo.fr/themes/custom/tisseo_theme/logo.svg" alt="Logo de Tisséo">
+        <p>Découvrez les lignes de bus et de tram de Toulouse</p>
+    </footer>
+</body>
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        font-family: Arial, sans-serif;
+    }
+
+    #but {
+        margin-top: 20px;
+        padding: 10px 20px;
+        font-size: 16px;
+        cursor: pointer;
+    }
+
+    #listeligne {
+        margin-top: 20px;
+        list-style-type: none;
+        padding: 0;
+    }
+
+    #listeligne li {
+        margin-bottom: 10px;
+        padding: 10px;
+        background-color: #f0f0f0;
+        border-radius: 5px;
+    }
+
+    footer {
+        margin-top: 30px;
+        text-align: center;
+    }
+
+    footer img {
+        width: 150px;
+    }  
+</style>
+</html>
